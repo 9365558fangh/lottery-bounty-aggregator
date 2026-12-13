@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抽奖悬赏聚合站</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="免费抽奖与 AI 悬赏聚合：B站免费抽奖逐条核对原动态，make.fun 免费悬赏公开接口每日同步。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="dateline" id="dateline">抽奖悬赏聚合站</p>
+    <div class="stats">
+      <div class="stat"><span class="num" id="stat-total">–</span><span class="lbl">场正在进行</span></div>
+      <div class="stat"><span class="num red" id="stat-free">–</span><span class="lbl">场完全免费</span></div>
+      <div class="stat"><span class="num green" id="stat-pool">–</span><span class="lbl">悬赏总奖池</span></div>
+    </div>
+    <p class="urgent" id="urgent"></p>
+  </header>
+
+  <div class="ad" role="complementary" aria-label="广告位">
+    <span class="ad-tag">广告</span>
+    <span class="ad-text">顶部横幅 728×90 · 预留广告位，AdSense 审核通过后接入</span>
+  </div>
+
+  <nav aria-label="分类">
+    <div class="cats" id="cats" role="group" aria-label="分类筛选">
+      <button type="button" data-cat="all" aria-pressed="true">全部 <span class="count" id="count-all"></span></button>
+      <button type="button" data-cat="lottery" aria-pressed="false">免费抽奖 <span class="count" id="count-lottery"></span></button>
+      <button type="button" data-cat="bounty" aria-pressed="false">AI 悬赏 <span class="count" id="count-bounty"></span></button>
+    </div>
+    <div class="toggles">
+      <button type="button" id="free-only" aria-pressed="false">只看免费</button>
+      <button type="button" id="sort-toggle" aria-label="切换排序">快截止优先 ⇅</button>
+    </div>
+  </nav>
+
+  <div class="toolbar">
+    <input type="search" id="search" placeholder="搜奖品、主办方、技能…" aria-label="搜索场次" autocomplete="off">
+    <button type="button" id="refresh">刷新</button>
+  </div>
+  <p class="statusline" id="statusline">正在拉最新场次…</p>
+
+  <section id="list" aria-live="polite"></section>
+
+  <div class="ad tall" role="complementary" aria-label="广告位">
+    <span class="ad-tag">广告</span>
+    <span class="ad-text">底部横幅 · 预留广告位，AdSense 审核通过后接入</span>
+  </div>
+
+  <footer>
+    <p>抽奖条件与时间按原动态核对，原文没写清的地方已标注，参加前以原动态为准；抽奖领奖邮费原文均未说明，中奖后如需付费先想清楚再领。悬赏奖金、报名费和截止时间来自 make.fun 公开接口，每天自动同步一次，提交前看原页规则。时间均为北京时间。</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
