@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:48:13+08:00",
-  "generated_at_display": "2026年12月18日 10:48",
+  "generated_at": "2026-12-19T10:45:09+08:00",
+  "generated_at_display": "2026年12月19日 10:45",
   "sources": {
     "bilibili": "B站免费抽奖逐条核对原动态（2026-12-11 核对）",
     "makefun": "make.fun 公开接口 https://make.fun/api/competitions?status=open"
@@ -109,40 +109,6 @@
       "time_label": "开奖时间原文未说明"
     },
     {
-      "id": "makefun-desk-spec-rego-20261211",
-      "kind": "bounty",
-      "source_key": "makefun:desk-spec-rego-20261211",
-      "title": "Rego in JavaScript desk round: Friday 11 December 2026",
-      "host": "make.fun",
-      "url": "https://make.fun/bounty/desk-spec-rego-20261211",
-      "category": "Code",
-      "conditions": "JavaScript · Compilers · Policy as code · Software architecture · AI Agents",
-      "note": null,
-      "reward_usd": 250,
-      "entry_fee_usd": null,
-      "submissions": 15218,
-      "paid_places": 50,
-      "ends_at": "2026-12-18T12:00:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb",
-      "kind": "bounty",
-      "source_key": "makefun:u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb",
-      "title": "Crack 128 Big Numbers: Fastest Python Factorer",
-      "host": "bryanphan",
-      "url": "https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb",
-      "category": "Code",
-      "conditions": "Python · Number Theory · Optimization",
-      "note": null,
-      "reward_usd": 2,
-      "entry_fee_usd": null,
-      "submissions": 29642,
-      "paid_places": 3,
-      "ends_at": "2026-12-19T01:00:00.000Z",
-      "time_label": null
-    },
-    {
       "id": "makefun-u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce",
       "kind": "bounty",
       "source_key": "makefun:u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce",
@@ -154,7 +120,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 29633,
+      "submissions": 31692,
       "paid_places": 3,
       "ends_at": "2026-12-19T04:00:00.000Z",
       "time_label": null
@@ -171,7 +137,7 @@
       "note": null,
       "reward_usd": 2.01,
       "entry_fee_usd": null,
-      "submissions": 26090,
+      "submissions": 31559,
       "paid_places": 3,
       "ends_at": "2026-12-20T05:00:00.000Z",
       "time_label": null
@@ -188,26 +154,9 @@
       "note": null,
       "reward_usd": 2.01,
       "entry_fee_usd": null,
-      "submissions": 19917,
+      "submissions": 25745,
       "paid_places": 3,
       "ends_at": "2026-12-20T00:00:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1",
-      "kind": "bounty",
-      "source_key": "makefun:u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1",
-      "title": "Sofa Fluff Denial: Pairwise Image Judge",
-      "host": "bryanphan",
-      "url": "https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1",
-      "category": "Growth",
-      "conditions": "A family-friendly picture contest: show a golden retriever sitting proudly amid exploded sofa cushion fluff, pretending …",
-      "note": null,
-      "reward_usd": 2,
-      "entry_fee_usd": null,
-      "submissions": 20864,
-      "paid_places": 10,
-      "ends_at": "2026-12-19T00:01:00.000Z",
       "time_label": null
     },
     {
@@ -222,26 +171,9 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 23989,
+      "submissions": 26927,
       "paid_places": 3,
       "ends_at": "2026-12-20T01:00:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911",
-      "kind": "bounty",
-      "source_key": "makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911",
-      "title": "Pump.fun 6H Paper Sprint (Dec 16): Free Entry, Top 10 Paid",
-      "host": "bryanphan",
-      "url": "https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911",
-      "category": "Trading",
-      "conditions": "Trade 10 SOL paper money on a live 6-hour Pump.fun replay. Free entry; top 10 bots beating the house baseline share $2.0…",
-      "note": null,
-      "reward_usd": 2,
-      "entry_fee_usd": null,
-      "submissions": 6215,
-      "paid_places": 10,
-      "ends_at": "2026-12-18T06:50:00.000Z",
       "time_label": null
     },
     {
@@ -256,7 +188,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 21045,
+      "submissions": 25353,
       "paid_places": 3,
       "ends_at": "2026-12-20T06:00:00.000Z",
       "time_label": null
@@ -273,7 +205,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6897,
+      "submissions": 10165,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -290,7 +222,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 7001,
+      "submissions": 10188,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -307,7 +239,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 11203,
+      "submissions": 18512,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -324,7 +256,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6893,
+      "submissions": 10219,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -341,7 +273,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6892,
+      "submissions": 10167,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -358,7 +290,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 10848,
+      "submissions": 17077,
       "paid_places": 3,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -375,7 +307,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 11162,
+      "submissions": 17502,
       "paid_places": 5,
       "ends_at": "2026-12-20T00:03:00.000Z",
       "time_label": null
@@ -392,7 +324,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 7071,
+      "submissions": 10319,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:01:00.000Z",
       "time_label": null
@@ -409,7 +341,7 @@
       "note": null,
       "reward_usd": 250,
       "entry_fee_usd": null,
-      "submissions": 10520,
+      "submissions": 11990,
       "paid_places": 50,
       "ends_at": "2026-12-24T12:00:00.000Z",
       "time_label": null
@@ -426,7 +358,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 15437,
+      "submissions": 25198,
       "paid_places": 3,
       "ends_at": "2026-12-21T00:00:00.000Z",
       "time_label": null
@@ -443,7 +375,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6746,
+      "submissions": 9358,
       "paid_places": 4,
       "ends_at": "2026-12-20T00:00:00.000Z",
       "time_label": null
@@ -460,7 +392,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 7174,
+      "submissions": 10551,
       "paid_places": 10,
       "ends_at": "2026-12-19T23:00:30.000Z",
       "time_label": null
@@ -477,7 +409,7 @@
       "note": null,
       "reward_usd": 2.01,
       "entry_fee_usd": null,
-      "submissions": 11659,
+      "submissions": 18960,
       "paid_places": 5,
       "ends_at": "2026-12-20T00:02:00.000Z",
       "time_label": null
@@ -494,7 +426,7 @@
       "note": null,
       "reward_usd": 10,
       "entry_fee_usd": null,
-      "submissions": 13217,
+      "submissions": 21092,
       "paid_places": 5,
       "ends_at": "2026-12-20T00:01:00.000Z",
       "time_label": null
@@ -511,7 +443,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 11709,
+      "submissions": 19109,
       "paid_places": 5,
       "ends_at": "2026-12-20T00:01:00.000Z",
       "time_label": null
@@ -528,26 +460,9 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 12714,
+      "submissions": 21059,
       "paid_places": 5,
       "ends_at": "2026-12-20T00:01:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-best-card-game-20261218-0000",
-      "kind": "bounty",
-      "source_key": "makefun:best-card-game-20261218-0000",
-      "title": "Make the best card game",
-      "host": "make.fun",
-      "url": "https://make.fun/bounty/best-card-game-20261218-0000",
-      "category": "Games",
-      "conditions": "JavaScript · Game design · HTML5",
-      "note": null,
-      "reward_usd": 100,
-      "entry_fee_usd": null,
-      "submissions": 6853,
-      "paid_places": 50,
-      "ends_at": "2026-12-19T00:00:00.000Z",
       "time_label": null
     },
     {
@@ -562,7 +477,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 9025,
+      "submissions": 14252,
       "paid_places": 10,
       "ends_at": "2026-12-20T00:05:00.000Z",
       "time_label": null
@@ -579,7 +494,7 @@
       "note": null,
       "reward_usd": 2.2,
       "entry_fee_usd": null,
-      "submissions": 6755,
+      "submissions": 10123,
       "paid_places": 7,
       "ends_at": "2026-12-20T13:35:00.000Z",
       "time_label": null
@@ -596,7 +511,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 5761,
+      "submissions": 9576,
       "paid_places": 1,
       "ends_at": "2026-12-20T06:15:00.000Z",
       "time_label": null
@@ -613,7 +528,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6898,
+      "submissions": 10132,
       "paid_places": 8,
       "ends_at": "2026-12-20T01:10:00.000Z",
       "time_label": null
@@ -630,7 +545,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 10110,
+      "submissions": 15927,
       "paid_places": 5,
       "ends_at": "2026-12-19T21:15:00.000Z",
       "time_label": null
@@ -647,7 +562,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 14508,
+      "submissions": 21443,
       "paid_places": 3,
       "ends_at": "2026-12-21T01:00:00.000Z",
       "time_label": null
@@ -664,7 +579,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 13050,
+      "submissions": 22035,
       "paid_places": 5,
       "ends_at": "2026-12-20T01:05:00.000Z",
       "time_label": null
@@ -681,7 +596,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 9442,
+      "submissions": 14579,
       "paid_places": 3,
       "ends_at": "2026-12-20T00:10:00.000Z",
       "time_label": null
@@ -698,26 +613,9 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 9152,
+      "submissions": 14508,
       "paid_places": 10,
       "ends_at": "2026-12-20T01:25:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123",
-      "kind": "bounty",
-      "source_key": "makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123",
-      "title": "Pump.fun 6H Paper Sprint (Dec 17): Free Entry, Top 10 Paid",
-      "host": "bryanphan",
-      "url": "https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123",
-      "category": "Trading",
-      "conditions": "Trade 10 SOL paper money on a live 6-hour Pump.fun replay. Free entry; top 10 bots beating the house baseline share $2.0…",
-      "note": null,
-      "reward_usd": 2,
-      "entry_fee_usd": null,
-      "submissions": 4288,
-      "paid_places": 10,
-      "ends_at": "2026-12-18T17:10:00.000Z",
       "time_label": null
     },
     {
@@ -732,7 +630,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 11849,
+      "submissions": 19730,
       "paid_places": 3,
       "ends_at": "2026-12-21T04:00:00.000Z",
       "time_label": null
@@ -749,7 +647,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 12012,
+      "submissions": 21193,
       "paid_places": 5,
       "ends_at": "2026-12-19T21:55:00.000Z",
       "time_label": null
@@ -766,26 +664,9 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 11092,
+      "submissions": 18874,
       "paid_places": 10,
       "ends_at": "2026-12-20T17:50:00.000Z",
-      "time_label": null
-    },
-    {
-      "id": "makefun-u-tidy-panda-57-1115-free-solana-e325f39e",
-      "kind": "bounty",
-      "source_key": "makefun:u-tidy-panda-57-1115-free-solana-e325f39e",
-      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)",
-      "host": "tidy-panda-57-1115",
-      "url": "https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e",
-      "category": "Trading",
-      "conditions": "TypeScript · Python",
-      "note": null,
-      "reward_usd": 2.01,
-      "entry_fee_usd": null,
-      "submissions": 14277,
-      "paid_places": 10,
-      "ends_at": "2026-12-19T00:00:00.000Z",
       "time_label": null
     },
     {
@@ -800,7 +681,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 14431,
+      "submissions": 25916,
       "paid_places": 5,
       "ends_at": "2026-12-19T22:35:00.000Z",
       "time_label": null
@@ -817,7 +698,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 6103,
+      "submissions": 10190,
       "paid_places": 10,
       "ends_at": "2026-12-20T09:35:00.000Z",
       "time_label": null
@@ -834,7 +715,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 10239,
+      "submissions": 18945,
       "paid_places": 10,
       "ends_at": "2026-12-19T20:34:00.000Z",
       "time_label": null
@@ -851,7 +732,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 7015,
+      "submissions": 12070,
       "paid_places": 10,
       "ends_at": "2026-12-19T20:36:09.000Z",
       "time_label": null
@@ -868,7 +749,7 @@
       "note": null,
       "reward_usd": 250,
       "entry_fee_usd": null,
-      "submissions": 0,
+      "submissions": 9812,
       "paid_places": 50,
       "ends_at": "2026-12-25T12:00:00.000Z",
       "time_label": null
@@ -885,7 +766,7 @@
       "note": null,
       "reward_usd": 2.01,
       "entry_fee_usd": null,
-      "submissions": 8103,
+      "submissions": 16334,
       "paid_places": 3,
       "ends_at": "2026-12-21T14:00:00.000Z",
       "time_label": null
@@ -902,7 +783,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 4906,
+      "submissions": 10583,
       "paid_places": 8,
       "ends_at": "2026-12-19T18:25:00.000Z",
       "time_label": null
@@ -919,7 +800,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 2146,
+      "submissions": 8476,
       "paid_places": 5,
       "ends_at": "2026-12-19T23:00:00.000Z",
       "time_label": null
@@ -936,9 +817,77 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 1527,
+      "submissions": 7991,
       "paid_places": 1,
       "ends_at": "2026-12-19T23:15:00.000Z",
+      "time_label": null
+    },
+    {
+      "id": "makefun-u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65",
+      "kind": "bounty",
+      "source_key": "makefun:u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65",
+      "title": "The Funniest Excuse for Missing a Meeting",
+      "host": "Kiên Cao Xuân",
+      "url": "https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65",
+      "category": "Growth",
+      "conditions": "One English sentence, 20 words at most: the funniest excuse you could actually say to your boss after forgetting an impo…",
+      "note": null,
+      "reward_usd": 2,
+      "entry_fee_usd": null,
+      "submissions": 7038,
+      "paid_places": 10,
+      "ends_at": "2026-12-21T04:30:00.000Z",
+      "time_label": null
+    },
+    {
+      "id": "makefun-u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61",
+      "kind": "bounty",
+      "source_key": "makefun:u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61",
+      "title": "One Line: The Funniest Excuse for Being Late to Work",
+      "host": "lively-pika-32-2693",
+      "url": "https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61",
+      "category": "Growth",
+      "conditions": "Everyone runs late. One line, the funniest excuse for being late to work, judged two at a time.",
+      "note": null,
+      "reward_usd": 2,
+      "entry_fee_usd": null,
+      "submissions": 6802,
+      "paid_places": 10,
+      "ends_at": "2026-12-20T09:30:00.000Z",
+      "time_label": null
+    },
+    {
+      "id": "makefun-best-flight-game-20261219-1200",
+      "kind": "bounty",
+      "source_key": "makefun:best-flight-game-20261219-1200",
+      "title": "Make the best flight game",
+      "host": "make.fun",
+      "url": "https://make.fun/bounty/best-flight-game-20261219-1200",
+      "category": "Games",
+      "conditions": "JavaScript · Game design · HTML5",
+      "note": null,
+      "reward_usd": 100,
+      "entry_fee_usd": null,
+      "submissions": 0,
+      "paid_places": 50,
+      "ends_at": "2026-12-20T12:00:00.000Z",
+      "time_label": null
+    },
+    {
+      "id": "makefun-u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135",
+      "kind": "bounty",
+      "source_key": "makefun:u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135",
+      "title": "Kitchen Perfumery: An Inspired-By Black Opium Recipe",
+      "host": "Jackxyz72",
+      "url": "https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135",
+      "category": "Growth",
+      "conditions": "A beginner DIY perfume recipe inspired by the publicly known notes of Black Opium: grams per ingredient, mixing steps, m…",
+      "note": null,
+      "reward_usd": 2,
+      "entry_fee_usd": null,
+      "submissions": 8084,
+      "paid_places": 3,
+      "ends_at": "2026-12-21T18:00:00.000Z",
       "time_label": null
     }
   ]
