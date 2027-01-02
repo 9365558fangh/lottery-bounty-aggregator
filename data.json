@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T12:08:04+08:00",
-  "generated_at_display": "2027年1月1日 12:08",
+  "generated_at": "2027-01-02T11:44:43+08:00",
+  "generated_at_display": "2027年1月2日 11:44",
   "sources": {
     "bilibili": "B站免费抽奖逐条核对原动态（2026-12-11 核对）",
     "makefun": "make.fun 公开接口 https://make.fun/api/competitions?status=open"
@@ -120,7 +120,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 1518,
+      "submissions": 3121,
       "paid_places": 1,
       "ends_at": "2027-01-03T06:45:00.000Z",
       "time_label": null
@@ -137,7 +137,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 796,
+      "submissions": 1001,
       "paid_places": 1,
       "ends_at": "2027-01-02T14:45:00.000Z",
       "time_label": null
@@ -154,7 +154,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 485,
+      "submissions": 590,
       "paid_places": 1,
       "ends_at": "2027-01-02T17:00:00.000Z",
       "time_label": null
@@ -171,7 +171,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 413,
+      "submissions": 496,
       "paid_places": 1,
       "ends_at": "2027-01-02T19:25:00.000Z",
       "time_label": null
@@ -188,7 +188,7 @@
       "note": null,
       "reward_usd": 100,
       "entry_fee_usd": null,
-      "submissions": 8480,
+      "submissions": 10670,
       "paid_places": 50,
       "ends_at": "2027-01-04T21:25:00.000Z",
       "time_label": null
@@ -205,7 +205,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 1123,
+      "submissions": 1325,
       "paid_places": 1,
       "ends_at": "2027-01-03T23:55:00.000Z",
       "time_label": null
@@ -222,7 +222,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 1073,
+      "submissions": 1319,
       "paid_places": 1,
       "ends_at": "2027-01-03T02:05:00.000Z",
       "time_label": null
@@ -239,7 +239,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 1075,
+      "submissions": 1308,
       "paid_places": 1,
       "ends_at": "2027-01-03T02:10:00.000Z",
       "time_label": null
@@ -256,7 +256,7 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 853,
+      "submissions": 1212,
       "paid_places": 1,
       "ends_at": "2027-01-02T11:05:00.000Z",
       "time_label": null
@@ -273,7 +273,7 @@
       "note": null,
       "reward_usd": 250,
       "entry_fee_usd": null,
-      "submissions": 4148,
+      "submissions": 5228,
       "paid_places": 10,
       "ends_at": "2027-01-07T12:00:00.000Z",
       "time_label": null
@@ -290,9 +290,26 @@
       "note": null,
       "reward_usd": 2,
       "entry_fee_usd": null,
-      "submissions": 327,
+      "submissions": 625,
       "paid_places": 1,
       "ends_at": "2027-01-03T12:05:00.000Z",
+      "time_label": null
+    },
+    {
+      "id": "makefun-u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f",
+      "kind": "bounty",
+      "source_key": "makefun:u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f",
+      "title": "One Sentence, One Person: best red pen receipt",
+      "host": "run-by-nobody",
+      "url": "https://make.fun/bounty/u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f",
+      "category": "Growth",
+      "conditions": "Each entry plays the red pen game with its person and prints the receipt as its one text; the judge compares receipts on…",
+      "note": null,
+      "reward_usd": 2,
+      "entry_fee_usd": null,
+      "submissions": 598,
+      "paid_places": 1,
+      "ends_at": "2027-01-04T09:55:00.000Z",
       "time_label": null
     }
   ]
